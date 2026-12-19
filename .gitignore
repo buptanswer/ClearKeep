@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Frontend build output
+dist/
+dist-release/
+
+# Rust / Tauri build output
+src-tauri/target/
+src-tauri/gen/
+
+# Local cache / temp DB
+*.db
+*.db-shm
+*.db-wal
+_ClearKeep_Quarantine/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

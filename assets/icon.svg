@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="55%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="frontCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="52" fill="url(#bg)"/>
+  <!-- Back duplicate frame (subtle translucent) -->
+  <rect x="52" y="54" width="122" height="106" rx="18" fill="#FFFFFF" fill-opacity="0.28"/>
+  <!-- Front sharp frame -->
+  <rect x="76" y="78" width="128" height="112" rx="20" fill="url(#frontCard)"/>
+  <!-- Crisp mountain + sun scene inside front frame -->
+  <circle cx="114" cy="116" r="14" fill="#0EA5E9"/>
+  <path d="M90 172 L126 130 L150 156 L166 138 L190 172 Z" fill="#2563EB" fill-opacity="0.9"/>
+  <path d="M126 130 L150 156 L166 138 L190 172 L116 172 Z" fill="#0EA5E9" fill-opacity="0.45"/>
+  <!-- Keep checkmark badge -->
+  <circle cx="192" cy="182" r="30" fill="url(#badge)" stroke="#FFFFFF" stroke-width="6"/>
+  <path d="M179 182 L188 191 L206 173" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
